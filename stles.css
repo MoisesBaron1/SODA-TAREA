@@ -1,0 +1,198 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    --position:0;
+    gap: 390px;
+}
+
+.soda{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+.soda> *{
+    grid-row:1;
+    grid-column: 1;   
+    width: 275px;
+    height: 100%;
+    
+}
+
+.lata,.sabor{
+    mask: url(./soda.svg);
+    mask-size: contain;
+    transition:  0.7s;
+}
+
+.sabor{
+    object-fit: cover;
+    mix-blend-mode: multiply;
+    object-position: calc(-275px * var(--position)) ;
+}
+
+button{
+    background-color:white;
+    height: 70px;
+    width: 70px;
+    border-radius: 150px;
+    border: 0px;
+    animation: palpito linear infinite 1s;
+}
+
+
+
+section{
+    display: flex;
+    position: fixed;
+    z-index: -1;
+    left: calc( -100vw * var(--position)) ;
+    transition:  0.7s;
+
+}
+
+section >*{
+    height: 100vh;
+    width: 100vw;
+}
+
+article{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.pear{background-color: rgb(214, 255, 154);}
+.apple{background-color: rgb(255, 78, 78);}
+.exotic{background-color: blueviolet;}
+
+h2{
+    display: flex;
+    animation: begin 1.4s;
+    opacity: 0.6;
+    position: relative;
+    font-size:300px ;
+    transition: 1s;
+    z-index: 2;
+    color: white;
+}
+
+@keyframes begin{
+    from{
+        
+        transform:translateY(-100%) ;
+    }
+    to{
+        
+        transform:translateY(0) ;
+    }
+}
+
+.frutas{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    z-index: 1;
+    gap: 100px;
+    animation: begin 2.4s;
+}
+
+
+
+ .one{
+    animation: flota linear infinite 3s;
+    width: 150px ;
+    height: 150px ;
+     margin-top:100px ;
+
+    
+
+ }
+
+ .two{
+    width: 150px ;
+    height: 150px ;
+    animation: flota linear infinite 3.2s;
+     margin:4px 0px 0px 20px ;
+    
+
+ }
+
+ .three{
+    width: 150px ;
+    height: 150px ;
+    animation: flota linear infinite 2.9s;
+     margin-top:60px ;
+ 
+
+ }
+
+ .four{
+    width: 150px ;
+    height: 150px ;
+    animation: flota linear infinite 2s;
+     margin-top:200px ;
+    
+
+ }
+
+ .five{
+    width: 150px ;
+    height: 150px ;
+    animation: flota linear infinite 4s;
+     margin-top:10px ;
+    
+
+ }
+
+
+ @keyframes flota{
+
+    0%{
+   
+        transform: scale(0.9) ;
+       
+        
+
+    }
+    50%{
+         
+         transform: scale(1) ;
+
+    }
+     100%{
+       
+        transform: scale(0.9) ;
+        
+
+    }
+ }
+
+ @keyframes palpito{
+
+ 0%{
+     transform: scale(1.2);
+    opacity: 0.6 ;
+ }
+ 50%{
+     transform: scale(1);
+    opacity: 1 ;
+ }
+ 100%{
+     transform: scale(1.2);
+    opacity: 0.6 ;
+ }
+ 
+ }
