@@ -1,4 +1,15 @@
-let atras = document.getElementById('atras');
+// ...existing code...
+
+document.addEventListener('keydown', function(event) {
+    if (event.key === "ArrowLeft") {
+        document.getElementById('atras').click();
+    }
+    if (event.key === "ArrowRight") {
+        document.getElementById('adelante').click();
+    }
+});
+
+// ...existing code...let atras = document.getElementById('atras');
 let adelantar = document.getElementById('adelante');
 let position = 0;
 let headings = document.querySelectorAll("h2")
@@ -50,3 +61,15 @@ function animation2(){
 
 }
 
+// ...existing code...
+
+document.addEventListener('keydown', function(event) {
+    if (event.key === "ArrowLeft") {
+        document.getElementById('atras').click();
+    }
+    if (event.key === "ArrowRight") {
+        document.getElementById('adelante').click();
+    }
+});
+
+// ...existing code...
